@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator codziennych wyzwań</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <div class="logo">
+            <h3>Random Challenge 🎲</h3>
+        </div>
+        <div class="naglowek">
+           <h1>Generator codziennych wyzwań 🎯</h1>
+        </div>
+    </header>
+    <main>
+        <div class="losowanie">
+           <button id="wylosuj">Wylosuj wyzwanie!</button>
+        </div>
+        <div class="wylosowaneWyzwanie">
+            <p id="wyzwanie"></p>
+        </div>
+        <div class="przyciski">
+                <button id="ukonczone">Ukończone!</button>
+               <button id="historia">Pokaż historię</button>
+        </div>
+        <div class="lista">
+            <ul id="listaHistorii"></ul>
+            <button id="wyczyscHistorie">Wyczyść historię</button>
+        </div>
+
+        <div class="statystykiLosowania">
+
+        <div class="statystyki">
+            <p>Łączna liczba wyzwań:  <span id="all"></span> 🎯</p>
+            <p>Wylosowane: <span id="wylosowaneCount"></span></p>
+            <p>Ukończone: <span id="ukonczoneCount"></span></p>
+        </div>
+        </div>
+
+    </main>
+    <footer>
+    <div class="footer-container">
+        
+        <div class="footer-section">
+            <h3>Random Challenge 🎲</h3>
+            <p>Losuj codzienne wyzwania i sprawdzaj swoje możliwości!</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Menu</h4>
+            <ul>
+                <li><a href="#">Strona główna</a></li>
+                <li><a href="#">O stronie</a></li>
+                <li><a href="#">Wyzwania 🎯</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Kontakt</h4>
+            <ul>
+                <li><a href="#">Email 📩</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Subskrypcja</h4>
+            <p>Bądź na bieżąco!</p>
+            <input type="email" placeholder="Twój email">
+            <button>Subskrybuj</button>
+        </div>
+
+        <div class="footer-section">
+            <h4>Informacje</h4>
+            <ul>
+                <li><a href="#">Polityka prywatności</a></li>
+            </ul>
+</div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Random Challenge. Wszelkie prawa zastrzeżone.</p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
